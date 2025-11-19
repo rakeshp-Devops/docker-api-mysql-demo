@@ -1,0 +1,6 @@
+node_modules/
+npm-debug.log
+.env
+docker-api-mysql-demo_mysql_data/
+.DS_Store
+*.zip
